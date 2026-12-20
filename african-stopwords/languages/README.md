@@ -16,4 +16,5 @@ Add the source of the data used to extract the stopwords as well as your name an
 |Kinyarwanda| rw | [KINNEWS and KIRNEWS: Benchmarking Cross-Lingual Text Classification for Kinyarwanda and Kirundi](https://aclanthology.org/2020.coling-main.480/)| added, reviewed by Andre Niyongabo Rubungo|
 | Kirundi | rn | [KINNEWS and KIRNEWS: Benchmarking Cross-Lingual Text Classification for Kinyarwanda and Kirundi](https://aclanthology.org/2020.coling-main.480/)| added, reviewed by Andre Niyongabo Rubungo |
 |Nigeria pidgin | pcm | [NaijaSenti: A Nigerian Twitter Sentiment Corpus for Multilingual Sentiment Analysis](https://github.com/hausanlp/NaijaSenti/tree/main/data/stopwords)| added by Samuel Oyerinde|
+|Amharic| am | Most frequent words in the first 200,000 lines of the Amharic portion of [CC-100](https://data.statmt.org/cc-100/), hand-filtered to function words | added by Tsion Shimelis ([@TsiOnshime](https://github.com/TsiOnshime)), reviewed by Anansi Sime ([@anansi-sime](https://github.com/anansi-sime)) |
 
