@@ -11,7 +11,7 @@ The rules help us build more intuitive preprocessors for the African language.
 - [Igbo](https://en.wikipedia.org/wiki/Igbo_language#Phonology)
 - [Fon](https://fr.wikipedia.org/wiki/Fon_(langue)#Prononciatio)
 - [Yoruba](https://en.wikipedia.org/wiki/Yoruba_language)
-
+- [Amharic](https://en.wikipedia.org/wiki/Amharic)
 
 ## Contributing
 To offer better rules for a languages, create an issue or pull request with information like:
