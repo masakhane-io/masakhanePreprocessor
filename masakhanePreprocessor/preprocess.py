@@ -155,6 +155,19 @@ class Preprocessor():
         
         #Now for punctuation and symbols removal
         if self.strip_punctuation:
+            if self.lang_rules.get('preserve_internal_apostrophes', False):
+                # Normalize apostrophes between letters before stripping other punctuation.
+                # Word-edge quotes are punctuation, not part of a contraction.
+                def internal_apostrophe(match):
+                    left = match.start() - 1
+                    right = match.end()
+                    while left >= 0 and unicodedata.category(text[left]).startswith('M'):
+                        left -= 1
+                    if left >= 0 and right < len(text) and text[left].isalpha() and text[right].isalpha():
+                        return "'"
+                    return ""
+
+                text = re.sub("['‘’]", internal_apostrophe, text)
             text=text.translate(self.PUNCT_TRANSLATE_UNICODE)
         if self.strip_symbols:
             text = text.translate(self.SYMBOLS_TRANSLATE_UNICODE)
